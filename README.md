@@ -1,16 +1,29 @@
-## Hi there 👋
+# 👋 Olá, eu sou Vinícius Rugani
 
-<!--
-**Ruganiz/Ruganiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um desenvolvedor em constante aprendizado, apaixonado por tecnologia, design e construção de projetos com propósito. Busco unir **criatividade, desempenho e boas práticas** em cada linha de código
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias & Ferramentas
+- **Linguagens:** JavaScript, HTML, CSS, Python  
+- **Frameworks:** React, Node.js, Express  
+- **Banco de Dados:** MySQL, MongoDB  
+- **Ferramentas:** Git, GitHub, VS Code, Figma  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projetos em Destaque
+- 🎨 **Portfólio Pessoal** – Um site moderno e interativo para apresentar meus projetos e habilidades.  
+- 💻 **Aplicativo Web** – Focado em experiência do usuário e performance.  
+- 🧠 **Projeto de IA/Automação** – Explorando integração de APIs e automações inteligentes.
+
+> Confira mais projetos no [meu repositório](https://github.com/Ruganiz).
+
+## 📈 Estatísticas
+![Estatísticas GitHub](https://github-readme-stats.vercel.app/api?username=Ruganiz&show_icons=true&theme=react)
+![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Ruganiz&layout=compact&theme=react)
+
+## 💬 Contato
+📫 **E-mail:** viniciusrugani295@gmail.com  
+🌐 **Portfólio:** [ruganiz.github.io](https://ruganiz.github.io)  
+📱 **LinkedIn:** [linkedin.com/in/viniciusrugani](https://linkedin.com/in/viniciusrugani)
+
+> “A tecnologia é a arte de transformar ideias em impacto.”
+
+
