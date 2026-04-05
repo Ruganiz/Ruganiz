@@ -2,7 +2,7 @@
 
 <h2 align="left">So...</h2>
 
-<img align="left" height="220" style="border-radius: 12px; margin-right: 16px;" src="https://i.ibb.co/QjNKYNnX/IMG-20251009-163640.jpg" />
+<img align="left" height="220" style="border-radius: 12px; margin-right: 16px;" src="https://i.ibb.co/zWzRgNy2/dev.png" />
 
 <p align="left">
   I'm an 18-year-old Brazilian (🇧🇷) developer currently pursuing a degree in Computer Science.<br>
