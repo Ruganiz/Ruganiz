@@ -1,7 +1,5 @@
 <h1 align="left">Hey! Vini here! 👋</h1>
 
-<img align="left" height="220" style="border-radius: 12px; margin-right: 16px;" src="https://i.ibb.co/zWzRgNy2/dev.png" />
-
 <p align="left">
   I'm an 18-year-old Brazilian (🇧🇷) developer currently pursuing a degree in Computer Science.<br>
   My passion lies in building <strong>aesthetic, minimalist, and highly functional interfaces</strong> — the kind that feel as good as they look.<br>
