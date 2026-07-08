@@ -1,7 +1,5 @@
 <h1 align="left">Hey! Vini here! 👋</h1>
 
-<h2 align="left">So...</h2>
-
 <img align="left" height="220" style="border-radius: 12px; margin-right: 16px;" src="https://i.ibb.co/zWzRgNy2/dev.png" />
 
 <p align="left">
@@ -9,7 +7,7 @@
   My passion lies in building <strong>aesthetic, minimalist, and highly functional interfaces</strong> — the kind that feel as good as they look.<br>
   While my heart is in Front-end development, I have a solid grasp of Back-end technologies, which allows me to build complete, scalable solutions from the ground up.<br>
   My main goal is to turn code into meaningful tools that solve real-world problems and deliver value to people. I'm always learning and chasing new challenges, with my eyes set on the <strong>global market and international projects</strong>.<br>
-  Let's build something great together! 🚀
+  Let's build something great together.
 </p>
 
 <br clear="left"/>
@@ -42,7 +40,7 @@
 
 ---
 
-<h2 align="left">Anyway,</h2>
+<h2 align="left">Anyway</h2>
 
 <p align="left">Feel free to reach out — whether it's about a project, an opportunity, or just to say hi.</p>
 
